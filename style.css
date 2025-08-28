@@ -1,0 +1,40 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0%;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+/*Header*/
+#restaurant-name {
+  text-align: center;
+  font-size: 3rem;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  margin: 20px;
+}
+/*category headings*/
+.menu categories h2 {
+  font-size: 2rem;
+  margin: 15px 0;
+  border-bottom: 2px salmon;
+  padding-bottom: 5px;
+}
+/*menu item layout*/
+#menu-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  border: 1px solid darkblue;
+  margin: 8px 0;
+  border-radius: 5px;
+  transition: cubic-bezier(0.23, 1, 0.32, 1);
+}
+body {
+  background-color: blanchedalmond;
+  border-radius: 15%;
+}
+img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+}
